@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\bin\Debug\net10.0\RegistroBiblioteca.exe
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\bin\Debug\net10.0\RegistroBiblioteca.deps.json
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\bin\Debug\net10.0\RegistroBiblioteca.runtimeconfig.json
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\bin\Debug\net10.0\RegistroBiblioteca.dll
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\bin\Debug\net10.0\RegistroBiblioteca.pdb
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.AssemblyInfo.cs
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.dll
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\refint\RegistroBiblioteca.dll
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.pdb
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\RegistroBiblioteca.genruntimeconfig.cache
+C:\Users\PC\Documents\ESTRUCTURA DE DATOS\RegistroBiblioteca\obj\Debug\net10.0\ref\RegistroBiblioteca.dll

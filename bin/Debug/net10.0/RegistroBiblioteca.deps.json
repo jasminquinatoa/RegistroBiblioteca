@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RegistroBiblioteca/1.0.0": {
+        "runtime": {
+          "RegistroBiblioteca.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RegistroBiblioteca/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
